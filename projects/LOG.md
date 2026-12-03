@@ -272,3 +272,4 @@
 | 698 | 2026-11-29 | ML              | [Random Forest Feature Importance](projects/day-698-random-forest-feature-importance/README.md) |
 | 699 | 2026-11-30 | Data Analysis   | [Time-Series Trend Decomposition](projects/day-699-time-series-trend-decomposition/README.md) |
 | 701 | 2026-12-02 | ML              | [Anomaly Detection on Sales Data](projects/day-701-anomaly-detection-on-sales-data/README.md) |
+| 702 | 2026-12-03 | ML              | [RFM Customer Segmentation](projects/day-702-rfm-customer-segmentation/README.md) |
