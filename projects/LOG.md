@@ -273,3 +273,4 @@
 | 699 | 2026-11-30 | Data Analysis   | [Time-Series Trend Decomposition](projects/day-699-time-series-trend-decomposition/README.md) |
 | 701 | 2026-12-02 | ML              | [Anomaly Detection on Sales Data](projects/day-701-anomaly-detection-on-sales-data/README.md) |
 | 702 | 2026-12-03 | ML              | [RFM Customer Segmentation](projects/day-702-rfm-customer-segmentation/README.md) |
+| 703 | 2026-12-04 | Data Analysis   | [EDA on E-Commerce Sales](projects/day-703-eda-on-e-commerce-sales/README.md) |
