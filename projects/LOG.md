@@ -278,3 +278,4 @@
 | 705 | 2026-12-06 | NLP             | [TF-IDF Resume Keyword Extractor](projects/day-705-tf-idf-resume-keyword-extractor/README.md) |
 | 706 | 2026-12-07 | ML              | [Ridge Regression House Price Predictor](projects/day-706-ridge-regression-house-price-predictor/README.md) |
 | 707 | 2026-12-08 | Data Analysis   | [SQL Window Functions with Pandas](projects/day-707-sql-window-functions-with-pandas/README.md) |
+| 708 | 2026-12-09 | ML              | [Random Forest Feature Importance](projects/day-708-random-forest-feature-importance/README.md) |
