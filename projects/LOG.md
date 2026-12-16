@@ -285,3 +285,4 @@
 | 712 | 2026-12-13 | ML              | [RFM Customer Segmentation](projects/day-712-rfm-customer-segmentation/README.md) |
 | 714 | 2026-12-15 | Data Analysis   | [Data Quality Checker](projects/day-714-data-quality-checker/README.md) |
 | 715 | 2026-12-16 | NLP             | [TF-IDF Resume Keyword Extractor](projects/day-715-tf-idf-resume-keyword-extractor/README.md) |
+| 715 | 2026-12-16 | NLP             | [TF-IDF Resume Keyword Extractor](projects/day-715-tf-idf-resume-keyword-extractor/README.md) |
