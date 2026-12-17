@@ -286,3 +286,4 @@
 | 714 | 2026-12-15 | Data Analysis   | [Data Quality Checker](projects/day-714-data-quality-checker/README.md) |
 | 715 | 2026-12-16 | NLP             | [TF-IDF Resume Keyword Extractor](projects/day-715-tf-idf-resume-keyword-extractor/README.md) |
 | 715 | 2026-12-16 | NLP             | [TF-IDF Resume Keyword Extractor](projects/day-715-tf-idf-resume-keyword-extractor/README.md) |
+| 716 | 2026-12-17 | ML              | [Ridge Regression House Price Predictor](projects/day-716-ridge-regression-house-price-predictor/README.md) |
