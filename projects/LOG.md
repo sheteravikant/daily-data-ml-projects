@@ -290,3 +290,4 @@
 | 717 | 2026-12-18 | Data Analysis   | [SQL Window Functions with Pandas](projects/day-717-sql-window-functions-with-pandas/README.md) |
 | 718 | 2026-12-19 | ML              | [Random Forest Feature Importance](projects/day-718-random-forest-feature-importance/README.md) |
 | 719 | 2026-12-20 | Data Analysis   | [Time-Series Trend Decomposition](projects/day-719-time-series-trend-decomposition/README.md) |
+| 720 | 2026-12-21 | ML              | [Customer Churn Mini-Model](projects/day-720-customer-churn-mini-model/README.md) |
