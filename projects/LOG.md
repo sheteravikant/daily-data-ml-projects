@@ -293,3 +293,4 @@
 | 720 | 2026-12-21 | ML              | [Customer Churn Mini-Model](projects/day-720-customer-churn-mini-model/README.md) |
 | 721 | 2026-12-22 | ML              | [Anomaly Detection on Sales Data](projects/day-721-anomaly-detection-on-sales-data/README.md) |
 | 722 | 2026-12-23 | ML              | [RFM Customer Segmentation](projects/day-722-rfm-customer-segmentation/README.md) |
+| 723 | 2026-12-24 | Data Analysis   | [EDA on E-Commerce Sales](projects/day-723-eda-on-e-commerce-sales/README.md) |
