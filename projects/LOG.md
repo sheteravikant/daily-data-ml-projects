@@ -294,3 +294,4 @@
 | 721 | 2026-12-22 | ML              | [Anomaly Detection on Sales Data](projects/day-721-anomaly-detection-on-sales-data/README.md) |
 | 722 | 2026-12-23 | ML              | [RFM Customer Segmentation](projects/day-722-rfm-customer-segmentation/README.md) |
 | 723 | 2026-12-24 | Data Analysis   | [EDA on E-Commerce Sales](projects/day-723-eda-on-e-commerce-sales/README.md) |
+| 724 | 2026-12-25 | Data Analysis   | [Data Quality Checker](projects/day-724-data-quality-checker/README.md) |
