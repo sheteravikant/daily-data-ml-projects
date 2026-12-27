@@ -296,3 +296,4 @@
 | 723 | 2026-12-24 | Data Analysis   | [EDA on E-Commerce Sales](projects/day-723-eda-on-e-commerce-sales/README.md) |
 | 724 | 2026-12-25 | Data Analysis   | [Data Quality Checker](projects/day-724-data-quality-checker/README.md) |
 | 725 | 2026-12-26 | NLP             | [TF-IDF Resume Keyword Extractor](projects/day-725-tf-idf-resume-keyword-extractor/README.md) |
+| 726 | 2026-12-27 | ML              | [Ridge Regression House Price Predictor](projects/day-726-ridge-regression-house-price-predictor/README.md) |
