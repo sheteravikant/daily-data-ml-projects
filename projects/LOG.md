@@ -299,3 +299,4 @@
 | 726 | 2026-12-27 | ML              | [Ridge Regression House Price Predictor](projects/day-726-ridge-regression-house-price-predictor/README.md) |
 | 727 | 2026-12-28 | Data Analysis   | [SQL Window Functions with Pandas](projects/day-727-sql-window-functions-with-pandas/README.md) |
 | 728 | 2026-12-29 | ML              | [Random Forest Feature Importance](projects/day-728-random-forest-feature-importance/README.md) |
+| 729 | 2026-12-30 | Data Analysis   | [Time-Series Trend Decomposition](projects/day-729-time-series-trend-decomposition/README.md) |
