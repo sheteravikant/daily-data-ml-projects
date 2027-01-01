@@ -301,3 +301,4 @@
 | 728 | 2026-12-29 | ML              | [Random Forest Feature Importance](projects/day-728-random-forest-feature-importance/README.md) |
 | 729 | 2026-12-30 | Data Analysis   | [Time-Series Trend Decomposition](projects/day-729-time-series-trend-decomposition/README.md) |
 | 730 | 2026-12-31 | ML              | [Customer Churn Mini-Model](projects/day-730-customer-churn-mini-model/README.md) |
+| 731 | 2027-01-01 | ML              | [Anomaly Detection on Sales Data](projects/day-731-anomaly-detection-on-sales-data/README.md) |
